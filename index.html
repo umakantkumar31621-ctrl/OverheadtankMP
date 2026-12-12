@@ -1,0 +1,647 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#164b9b">
+<meta name="description" content="overheadtankMP offers RCC overhead water tank construction, concrete water storage tanks, staging, foundation and waterproofing services in Indore, Madhya Pradesh.">
+<title>overheadtankMP | RCC Overhead Water Tank Builders</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+ --blue:#164b9b;
+ --deep:#102d59;
+ --light:#edf4ff;
+ --orange:#f39a37;
+ --ink:#14233b;
+ --muted:#64748b;
+ --white:#fff;
+ --line:#e5ebf3;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:85px}
+body{font-family:'DM Sans',sans-serif;color:var(--ink)}
+a{text-decoration:none;color:inherit}
+button,input,textarea,select{font:inherit}
+.container{width:min(1160px,90%);margin:auto}
+.btn{
+ display:inline-block;background:var(--blue);color:white;
+ padding:15px 25px;border-radius:5px;font-weight:700;
+ border:1px solid var(--blue);transition:.3s;cursor:pointer
+}
+.btn:hover{background:var(--deep);transform:translateY(-3px);
+ box-shadow:0 10px 25px #164b9b35}
+.btn-white{background:white;color:var(--blue);border-color:white}
+.btn-white:hover{background:var(--light);color:var(--deep)}
+.btn-outline{border:1px solid #ffffffa8;color:white;
+ padding:14px 24px;border-radius:5px;display:inline-block;transition:.3s}
+.btn-outline:hover{background:white;color:var(--blue)}
+
+/* NAVIGATION */
+header{
+ height:78px;position:fixed;top:0;left:0;width:100%;
+ z-index:100;background:#ffffffed;backdrop-filter:blur(14px);
+ border-bottom:1px solid var(--line)
+}
+nav{height:100%;display:flex;align-items:center;justify-content:space-between}
+.logo{font:800 23px Manrope;color:var(--blue);letter-spacing:-1px}
+.logo span{color:var(--orange)}
+.navlinks{display:flex;align-items:center;gap:28px;font-size:14px;font-weight:600}
+.navlinks a{transition:.2s}
+.navlinks a:hover{color:var(--blue)}
+.menu{display:none;font-size:27px;color:var(--blue);cursor:pointer}
+
+/* HERO */
+.hero{
+ min-height:740px;padding:130px 0 80px;display:flex;align-items:center;
+ color:white;
+ background:
+ linear-gradient(90deg,#102d59f5 0%,#164b9bd9 55%,#164b9b55 100%),
+ url('https://5.imimg.com/data5/ANDROID/Default/2023/12/372730495/PL/JL/GH/141681420/product-jpeg-500x500.jpg') center/cover;
+}
+.hero-content{max-width:730px;animation:rise 1s ease both}
+.eyebrow{font-size:12px;font-weight:800;letter-spacing:3px;
+ text-transform:uppercase;color:#ffc477;margin-bottom:23px}
+.hero h1{font:800 clamp(42px,6vw,76px)/1.1 Manrope;
+ margin-bottom:24px;letter-spacing:-2px}
+.hero h1 span{color:#ffbd70}
+.hero p{font-size:17px;line-height:1.85;color:#e2eafa;max-width:620px}
+.hero-actions{display:flex;gap:15px;flex-wrap:wrap;margin-top:34px}
+.hero-contact{display:flex;align-items:flex-start;gap:14px;margin-top:24px}
+.hero-contact-card{display:flex;flex-direction:column;align-items:center;gap:7px}
+.hero-contact-card img{width:118px;height:152px;object-fit:cover;border:2px solid #ffffffc7;
+ border-radius:8px;box-shadow:0 6px 18px #0003}
+.hero-contact-name{color:white;font-size:15px;font-weight:700;line-height:1.2;
+ text-align:center;white-space:nowrap}
+.hero-phone{color:white;font-size:13px;font-weight:800;white-space:nowrap}
+.hero-phone:hover{color:#ffbd70}
+.hero-note{font-size:13px;color:#d5e4fa;margin-top:38px;letter-spacing:1px}
+@keyframes rise{
+ from{opacity:0;transform:translateY(35px)}
+ to{opacity:1;transform:translateY(0)}
+}
+
+/* TRUST BAR */
+.trust{background:var(--blue);color:white;padding:21px 0}
+.trust-row{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;font-size:14px;font-weight:700}
+
+/* GENERAL SECTIONS */
+section{padding:95px 0}
+.tag{color:var(--blue);font-size:12px;font-weight:800;
+ letter-spacing:2px;text-transform:uppercase;margin-bottom:14px}
+.heading{font:800 clamp(30px,4vw,45px)/1.2 Manrope;
+ color:var(--deep);margin-bottom:18px}
+.desc{font-size:15px;color:var(--muted);line-height:1.9;max-width:680px}
+
+/* ABOUT */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.about-photo{height:450px;position:relative;border-radius:9px;overflow:hidden;background:var(--light)}
+.about-photo img{height:100%;width:100%;object-fit:cover;transition:.6s}
+.about-photo:hover img{transform:scale(1.06)}
+.photo-label{position:absolute;bottom:18px;left:18px;background:white;
+ padding:17px 23px;border-left:4px solid var(--orange);box-shadow:0 8px 30px #0002}
+.photo-label strong{font-size:18px;color:var(--blue);display:block}
+.photo-label small{color:var(--muted)}
+.about-points{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:28px}
+.point{background:var(--light);padding:17px;border-radius:5px;border-left:3px solid var(--blue)}
+.point strong{display:block;color:var(--deep);margin-bottom:5px}
+.point small{color:var(--muted);line-height:1.5}
+
+/* SERVICES */
+.services{background:#f5f8fc}
+.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
+.service-card{background:white;padding:29px 25px;border:1px solid var(--line);
+ border-radius:8px;transition:.35s}
+.service-card:hover{transform:translateY(-8px);border-color:#8aafe5;
+ box-shadow:0 18px 40px #183d6b14}
+.service-icon{width:55px;height:55px;border-radius:10px;
+ background:var(--light);display:grid;place-items:center;
+ color:var(--blue);font-size:27px;margin-bottom:20px}
+.service-card h3{font:700 19px Manrope;color:var(--deep);margin-bottom:12px}
+.service-card p{font-size:14px;color:var(--muted);line-height:1.8}
+
+/* PROCESS */
+.process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px}
+.process{padding:25px;background:#f5f8fc;border-top:3px solid var(--blue)}
+.process b{font:800 32px Manrope;color:#9bb8e3}
+.process h3{margin:13px 0 8px;color:var(--deep)}
+.process p{font-size:14px;color:var(--muted);line-height:1.7}
+
+/* PROJECT GALLERY */
+.ot-gallery{padding:88px 0;overflow:hidden;background:#f5f8fd;color:#102b50}
+.ot-gallery__heading{max-width:760px;margin:0 auto 38px;padding:0 22px;text-align:center}
+.ot-gallery__eyebrow{color:#1769c2;font-size:12px;font-weight:800;letter-spacing:2.5px}
+.ot-gallery__heading h2{margin:10px 0;font-size:clamp(28px,4vw,42px);line-height:1.15}
+.ot-gallery__heading p{margin:0;color:#60738b;line-height:1.7}
+.ot-gallery__viewport{width:100%;overflow:hidden;
+ -webkit-mask-image:linear-gradient(to right,transparent,#000 4%,#000 96%,transparent);
+ mask-image:linear-gradient(to right,transparent,#000 4%,#000 96%,transparent)}
+.ot-gallery__track{display:flex;width:max-content;gap:22px;padding:12px 11px 26px;
+ animation:ot-gallery-scroll 58s linear infinite;will-change:transform}
+.ot-gallery__viewport:hover .ot-gallery__track,
+.ot-gallery__viewport:focus-within .ot-gallery__track{animation-play-state:paused}
+.ot-gallery__card{position:relative;flex:0 0 330px;height:390px;overflow:hidden;
+ border-radius:18px;background:#dce6f2;box-shadow:0 14px 35px #0f2d5026;isolation:isolate}
+.ot-gallery__card img{display:block;width:100%;height:100%;object-fit:cover;
+ transition:transform .7s cubic-bezier(.2,.7,.2,1),filter .5s ease}
+.ot-gallery__card:hover img{transform:scale(1.08);filter:saturate(1.08)}
+.ot-gallery__caption{position:absolute;inset:auto 0 0;padding:58px 22px 22px;color:white;
+ background:linear-gradient(transparent,#051831eb)}
+.ot-gallery__caption span{color:#a9d3ff;font-size:10px;font-weight:800;letter-spacing:1.7px}
+.ot-gallery__caption h3{margin:8px 0 0;font-size:21px;line-height:1.25}
+.ot-gallery__hint{margin-top:8px;text-align:center;color:#71839a;font-size:12px}
+@keyframes ot-gallery-scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* WHY US */
+.why{background:var(--deep);color:white}
+.why .heading{color:white}
+.why .desc{color:#c2d2e8}
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px}
+.why-card{padding:24px;border:1px solid #ffffff30;border-radius:7px;transition:.3s}
+.why-card:hover{background:#ffffff12;transform:translateY(-5px)}
+.why-card span{font:800 30px Manrope;color:#ffb966}
+.why-card h3{margin:14px 0 9px}
+.why-card p{font-size:14px;color:#c2d2e8;line-height:1.8}
+
+/* CTA */
+.cta{background:linear-gradient(110deg,var(--blue),#2869b7);color:white;padding:65px 0}
+.cta-row{display:flex;align-items:center;justify-content:space-between;gap:25px;flex-wrap:wrap}
+.cta h2{font:800 clamp(27px,4vw,38px) Manrope;margin-bottom:10px}
+.cta p{color:#e0eaff;line-height:1.7}
+
+/* CONTACT */
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:55px}
+.contact-details{display:grid;gap:22px;margin-top:30px}
+.contact-item{display:flex;gap:14px;align-items:flex-start}
+.contact-icon{width:44px;height:44px;background:var(--light);color:var(--blue);
+ border-radius:8px;display:grid;place-items:center;font-size:20px;flex-shrink:0}
+.contact-item strong{display:block;color:var(--deep);margin-bottom:5px}
+.contact-item span{font-size:14px;color:var(--muted)}
+form{background:#f5f8fc;border:1px solid var(--line);padding:30px;border-radius:9px}
+form h3{font:700 22px Manrope;color:var(--deep);margin-bottom:22px}
+form input,form textarea,form select{
+ width:100%;padding:14px;margin-bottom:14px;
+ border:1px solid #dce4ee;background:white;border-radius:5px;outline:none;color:var(--ink)
+}
+form input:focus,form textarea:focus,form select:focus{border-color:var(--blue)}
+form textarea{height:120px;resize:vertical}
+form button{width:100%}
+
+/* FOOTER */
+footer{background:#0b1f3c;color:#c4d3e8;padding:55px 0 20px}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px}
+footer h3{color:white;margin-bottom:15px}
+footer p,footer a{font-size:14px;line-height:2;color:#b5c6dd}
+footer a:hover{color:#ffbd70}
+.copyright{border-top:1px solid #ffffff25;margin-top:35px;padding-top:20px;text-align:center;font-size:13px}
+
+/* WHATSAPP */
+.whatsapp{position:fixed;bottom:24px;right:24px;z-index:110;
+ width:59px;height:59px;border-radius:50%;display:grid;place-items:center;
+ background:#20bd65;color:white;font-size:27px;
+ box-shadow:0 8px 24px #0003;transition:.3s}
+.whatsapp:hover{transform:scale(1.12)}
+
+/* SCROLL ANIMATION */
+.reveal{opacity:0;transform:translateY(30px);transition:.75s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+
+@media(max-width:850px){
+ .navlinks{display:none;position:absolute;top:78px;left:0;width:100%;
+ padding:25px;background:white;box-shadow:0 12px 20px #0001;
+ flex-direction:column;align-items:flex-start}
+ .navlinks.open{display:flex}
+ .menu{display:block}
+ .nav-cta{display:none}
+ .about-grid,.contact-grid{grid-template-columns:1fr}
+ .service-grid{grid-template-columns:repeat(2,1fr)}
+ .why-grid{grid-template-columns:repeat(2,1fr)}
+ .process-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:550px){
+ .hero{min-height:690px}
+ .hero h1{font-size:44px}
+ .hero-contact{gap:12px}
+ .hero-contact-card img{width:96px;height:124px}
+ .hero-phone{font-size:12px}
+ section{padding:70px 0}
+ .service-grid,.why-grid,.process-grid{grid-template-columns:1fr}
+ .about-points{grid-template-columns:1fr}
+ .about-photo{height:330px}
+ .footer-grid{grid-template-columns:1fr}
+ .trust-row{flex-direction:column}
+ .ot-gallery{padding:62px 0}
+ .ot-gallery__track{gap:14px;animation-duration:48s}
+ .ot-gallery__card{flex-basis:78vw;height:360px}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}
+ .reveal{opacity:1;transform:none}
+ .ot-gallery__track{animation:none}
+ .ot-gallery__viewport{overflow-x:auto}
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+ <div class="container">
+  <nav>
+   <a href="#home" class="logo">overheadtank<span>MP.</span></a>
+   <div class="navlinks" id="navlinks">
+    <a href="#home">Home</a>
+    <a href="#about">About Us</a>
+    <a href="#services">Services</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+   </div>
+   <a href="#contact" class="btn nav-cta">Get A Quote ↗</a>
+   <div class="menu" onclick="toggleMenu()" aria-label="Toggle navigation">☰</div>
+  </nav>
+ </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" id="home">
+ <div class="container">
+  <div class="hero-content">
+   <div class="eyebrow">Indore • Dewas • Ujjain • Madhya Pradesh • India</div>
+   <h1>Strong Structures.<br>Reliable Water.<br><span>Lasting Trust.</span></h1>
+   <p>Welcome to overheadtankMP. We provide overhead concrete water tank construction and civil engineering solutions with a focus on quality, structural strength and reliable execution.</p>
+   <div class="hero-actions">
+    <a href="#contact" class="btn btn-white">Request A Quote ↗</a>
+    <a href="#services" class="btn-outline">Explore Services</a>
+   </div>
+   <div class="hero-contact" role="group" aria-label="Call our team">
+    <div class="hero-contact-card">
+     <img src="images/team-01.jpeg" alt="First team representative">
+     <strong class="hero-contact-name">Umakant Sharma</strong>
+     <a class="hero-phone" href="tel:+916202414446">+91 62024 14446</a>
+    </div>
+    <div class="hero-contact-card">
+     <img src="images/team-02.jpeg" alt="Second team representative">
+     <strong class="hero-contact-name">Ashok Sharma</strong>
+     <a class="hero-phone" href="tel:+918827640267">8827640267</a>
+    </div>
+   </div>
+   <div class="hero-note">RCC TANKS • CONSTRUCTION • WATER INFRASTRUCTURE</div>
+  </div>
+ </div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust">
+ <div class="container trust-row">
+  <span>✓ Quality-Focused Work</span>
+  <span>✓ Engineering Coordination</span>
+  <span>✓ Safety-Conscious Execution</span>
+  <span>✓ Customer Support</span>
+ </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+ <div class="container about-grid">
+  <div class="about-photo reveal">
+   <img src="images/about-tank.jpeg" alt="Concrete overhead water tank under construction">
+   <div class="photo-label">
+    <strong>overheadtankMP</strong>
+    <small>Overhead Tank Builders | Indore</small>
+   </div>
+  </div>
+
+  <div class="reveal">
+   <div class="tag">About Our Company</div>
+   <h2 class="heading">RCC Overhead Tank Construction.</h2>
+   <p class="desc">overheadtankMP provides overhead water tank construction and civil engineering services in Indore and surrounding areas. Our goal is to deliver dependable construction through proper planning, suitable materials and quality-focused execution.</p>
+
+   <div class="about-points">
+    <div class="point"><strong>Quality Focus</strong><small>Attention to materials and workmanship</small></div>
+    <div class="point"><strong>Safety First</strong><small>Responsible construction practices</small></div>
+    <div class="point"><strong>Smart Planning</strong><small>Project-focused coordination</small></div>
+    <div class="point"><strong>Client Support</strong><small>Clear communication and updates</small></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+ <div class="container">
+  <div class="tag">Our Expertise</div>
+  <h2 class="heading">Our Construction Services</h2>
+  <p class="desc">Overhead water tank and civil construction solutions designed around your project requirements.</p>
+
+  <div class="service-grid">
+   <article class="service-card reveal">
+    <div class="service-icon">🏗️</div>
+    <h3>RCC Overhead Tanks</h3>
+    <p>Reinforced concrete elevated water tank construction with engineering-led planning and execution.</p>
+   </article>
+   <article class="service-card reveal">
+    <div class="service-icon">📐</div>
+    <h3>Structural Design</h3>
+    <p>Structural design coordination and technical planning according to site and project requirements.</p>
+   </article>
+   <article class="service-card reveal">
+    <div class="service-icon">🧱</div>
+    <h3>Foundation Work</h3>
+    <p>Foundation construction planned for suitable soil and structural requirements.</p>
+   </article>
+   <article class="service-card reveal">
+    <div class="service-icon">🏢</div>
+    <h3>Staging & Columns</h3>
+    <p>RCC supporting structures, staging and columns for elevated water storage tanks.</p>
+   </article>
+   <article class="service-card reveal">
+    <div class="service-icon">💧</div>
+    <h3>Waterproofing</h3>
+    <p>Waterproofing and leakage-prevention solutions for water storage structures.</p>
+   </article>
+   <article class="service-card reveal">
+    <div class="service-icon">🔧</div>
+    <h3>Repair & Maintenance</h3>
+    <p>Repair, inspection and maintenance services for existing overhead water tanks.</p>
+   </article>
+  </div>
+ </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process">
+ <div class="container">
+  <div class="tag">Our Work Process</div>
+  <h2 class="heading">A Clear Process. A Strong Result.</h2>
+  <p class="desc">We focus on a structured approach from initial consultation to final project handover.</p>
+
+  <div class="process-grid">
+   <div class="process reveal"><b>01</b><h3>Consultation</h3><p>Understand your water storage needs, capacity and site requirements.</p></div>
+   <div class="process reveal"><b>02</b><h3>Planning</h3><p>Coordinate site assessment, design and project execution planning.</p></div>
+   <div class="process reveal"><b>03</b><h3>Construction</h3><p>Carry out construction with quality checks and safety practices.</p></div>
+   <div class="process reveal"><b>04</b><h3>Handover</h3><p>Complete inspection and hand over the finished project.</p></div>
+  </div>
+ </div>
+</section>
+
+<!-- PROJECT GALLERY -->
+<section class="ot-gallery" id="projects">
+ <div class="ot-gallery__heading">
+  <span class="ot-gallery__eyebrow">OUR PROJECTS</span>
+  <h2>Our Concrete Overhead Tank Work</h2>
+  <p>Real site photographs showing RCC tank construction, staging and completed structures.</p>
+ </div>
+
+ <div class="ot-gallery__viewport" aria-label="Moving gallery of overhead concrete tank projects">
+  <div class="ot-gallery__track">
+   <article class="ot-gallery__card">
+    <img src="images/tank-01.jpg" alt="RCC overhead tank construction stage" loading="lazy">
+    <div class="ot-gallery__caption"><span>01 / CONSTRUCTION</span><h3>RCC Overhead Tank</h3></div>
+   </article>
+   <article class="ot-gallery__card">
+    <img src="images/tank-02.jpg" alt="Elevated concrete water tank structure" loading="lazy">
+    <div class="ot-gallery__caption"><span>02 / STRUCTURE</span><h3>Elevated Tank Structure</h3></div>
+   </article>
+   <article class="ot-gallery__card">
+    <img src="images/tank-03.jpg" alt="RCC tank reinforcement and formwork" loading="lazy">
+    <div class="ot-gallery__caption"><span>03 / REINFORCEMENT</span><h3>Reinforcement &amp; Formwork</h3></div>
+   </article>
+   <article class="ot-gallery__card">
+    <img src="images/tank-04.jpg" alt="Circular concrete tank base construction" loading="lazy">
+    <div class="ot-gallery__caption"><span>04 / BASE WORK</span><h3>Circular Tank Base</h3></div>
+   </article>
+   <article class="ot-gallery__card">
+    <img src="images/tank-05.jpg" alt="Concrete tank staging and structural work" loading="lazy">
+    <div class="ot-gallery__caption"><span>05 / STAGING</span><h3>Tank Staging Work</h3></div>
+   </article>
+   <article class="ot-gallery__card">
+    <img src="images/tank-06.jpg" alt="Concrete overhead tank site progress" loading="lazy">
+    <div class="ot-gallery__caption"><span>06 / SITE PROGRESS</span><h3>Concrete Tank Work</h3></div>
+   </article>
+   <article class="ot-gallery__card">
+    <img src="images/tank-07.jpg" alt="RCC overhead tank formwork" loading="lazy">
+    <div class="ot-gallery__caption"><span>07 / FORMWORK</span><h3>RCC Tank Formwork</h3></div>
+   </article>
+   <article class="ot-gallery__card">
+    <img src="images/tank-08.jpg" alt="Elevated water tank under construction" loading="lazy">
+    <div class="ot-gallery__caption"><span>08 / CONSTRUCTION</span><h3>Elevated Water Tank</h3></div>
+   </article>
+   <article class="ot-gallery__card">
+    <img src="images/tank-09.jpg" alt="Circular RCC tank foundation work" loading="lazy">
+    <div class="ot-gallery__caption"><span>09 / FOUNDATION</span><h3>Circular RCC Foundation</h3></div>
+   </article>
+   <article class="ot-gallery__card">
+    <img src="images/tank-10.jpg" alt="Concrete tank structural progress" loading="lazy">
+    <div class="ot-gallery__caption"><span>10 / STRUCTURAL WORK</span><h3>Tank Structure Progress</h3></div>
+   </article>
+   <article class="ot-gallery__card">
+    <img src="images/tank-11.jpg" alt="RCC tank staging and shuttering" loading="lazy">
+    <div class="ot-gallery__caption"><span>11 / SHUTTERING</span><h3>Staging &amp; Shuttering</h3></div>
+   </article>
+   <article class="ot-gallery__card">
+    <img src="images/tank-12.jpg" alt="Concrete overhead tank structure" loading="lazy">
+    <div class="ot-gallery__caption"><span>12 / COMPLETED WORK</span><h3>Concrete Tank Structure</h3></div>
+   </article>
+   <article class="ot-gallery__card">
+    <img src="images/tank-13.jpg" alt="Elevated RCC water tank project" loading="lazy">
+    <div class="ot-gallery__caption"><span>13 / FINISHED PROJECT</span><h3>Elevated RCC Water Tank</h3></div>
+   </article>
+  </div>
+ </div>
+ <div class="ot-gallery__hint">Move your cursor over the photos to pause the gallery</div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="why">
+ <div class="container">
+  <div class="tag" style="color:#ffbd70">Why Choose Us</div>
+  <h2 class="heading">Quality Is Built Into Every Detail.</h2>
+  <p class="desc">Our approach is centered on reliable execution, transparent communication and attention to construction quality.</p>
+
+  <div class="why-grid">
+   <div class="why-card reveal"><span>01</span><h3>Quality Work</h3><p>Focus on appropriate materials and workmanship.</p></div>
+   <div class="why-card reveal"><span>02</span><h3>Project Planning</h3><p>Organized coordination around project needs.</p></div>
+   <div class="why-card reveal"><span>03</span><h3>Safety Practices</h3><p>Responsible and safety-conscious site work.</p></div>
+   <div class="why-card reveal"><span>04</span><h3>Client Support</h3><p>Communication throughout the project journey.</p></div>
+  </div>
+ </div>
+</section>
+
+<!-- CONTACT CTA -->
+<section class="cta">
+ <div class="container cta-row">
+  <div>
+   <h2>Planning an Overhead Water Tank?</h2>
+   <p>Contact overheadtankMP to discuss your project in Indore.</p>
+  </div>
+  <a href="https://wa.me/916202414446" target="_blank" rel="noopener" class="btn btn-white">Talk To Our Team ↗</a>
+ </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+ <div class="container contact-grid">
+  <div>
+   <div class="tag">Contact Us</div>
+   <h2 class="heading">Let's Discuss Your Next Project.</h2>
+   <p class="desc">Need an overhead water tank or civil construction service? Send us your requirements and connect directly with our team.</p>
+
+   <div class="contact-details">
+    <div class="contact-item">
+     <div class="contact-icon">📍</div>
+     <div><strong>Location</strong><span>Indore, Ujjain, Dewas</span></div>
+    </div>
+    <div class="contact-item">
+     <div class="contact-icon">☎</div>
+     <div><strong>Phone / WhatsApp</strong><span>+91 62024 14446</span></div>
+    </div>
+    <div class="contact-item">
+     <div class="contact-icon">◷</div>
+     <div><strong>Enquiries</strong><span>Contact us directly on WhatsApp</span></div>
+    </div>
+   </div>
+  </div>
+
+  <form id="contactForm">
+   <h3>Request A Project Consultation</h3>
+
+   <input id="name" type="text" placeholder="Your Full Name" required>
+
+   <input id="phone" type="tel" placeholder="Your Mobile Number" required>
+
+   <select id="service" required>
+    <option value="">Choose a Service</option>
+    <option>RCC Overhead Water Tank</option>
+    <option>Structural Design</option>
+    <option>Foundation & Staging</option>
+    <option>Waterproofing</option>
+    <option>Repair & Maintenance</option>
+    <option>Other Civil Construction</option>
+   </select>
+
+   <textarea id="message" placeholder="Tell us about your project, location and tank capacity"></textarea>
+
+   <button class="btn" type="submit">Send Enquiry on WhatsApp ↗</button>
+  </form>
+ </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+ <div class="container">
+  <div class="footer-grid">
+   <div>
+    <h3 class="logo" style="color:white">overheadtank<span>MP.</span></h3>
+    <p>Overhead water tank construction and civil engineering solutions in Indore, Madhya Pradesh.</p>
+   </div>
+
+   <div>
+    <h3>Quick Links</h3>
+    <p>
+     <a href="#home">Home</a><br>
+     <a href="#about">About Us</a><br>
+     <a href="#services">Services</a><br>
+     <a href="#projects">Projects</a>
+    </p>
+   </div>
+
+   <div>
+    <h3>Contact Details</h3>
+    <p>
+     Indore, Madhya Pradesh<br>
+     <a href="tel:+916202414446">+91 62024 14446</a><br>
+     <a href="https://wa.me/916202414446">WhatsApp Us</a>
+    </p>
+   </div>
+  </div>
+
+  <div class="copyright">
+   © <span id="year"></span> overheadtankMP. All Rights Reserved.
+  </div>
+ </div>
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+<a class="whatsapp"
+ href="https://wa.me/916202414446"
+ target="_blank"
+ rel="noopener"
+ aria-label="Chat with overheadtankMP on WhatsApp">☏</a>
+
+<script>
+/* MOBILE MENU */
+function toggleMenu(){
+ document.getElementById('navlinks').classList.toggle('open');
+}
+
+document.querySelectorAll('.navlinks a').forEach(link=>{
+ link.addEventListener('click',()=>{
+  document.getElementById('navlinks').classList.remove('open');
+ });
+});
+
+/* SCROLL ANIMATION */
+const observer=new IntersectionObserver(entries=>{
+ entries.forEach(entry=>{
+  if(entry.isIntersecting){
+   entry.target.classList.add('visible');
+   observer.unobserve(entry.target);
+  }
+ });
+},{threshold:.12});
+
+document.querySelectorAll('.reveal').forEach(el=>{
+ observer.observe(el);
+});
+
+/* LOOP THE PROJECT GALLERY */
+const galleryTrack=document.querySelector('.ot-gallery__track');
+if(galleryTrack&&!galleryTrack.dataset.duplicated){
+ [...galleryTrack.children].forEach(card=>{
+  const clone=card.cloneNode(true);
+  clone.setAttribute('aria-hidden','true');
+  galleryTrack.appendChild(clone);
+ });
+ galleryTrack.dataset.duplicated='true';
+}
+
+/* AUTOMATIC COPYRIGHT YEAR */
+document.getElementById('year').textContent=new Date().getFullYear();
+
+/* WHATSAPP ENQUIRY FORM */
+document.getElementById('contactForm').addEventListener('submit',function(e){
+ e.preventDefault();
+
+ const name=document.getElementById('name').value.trim();
+ const phone=document.getElementById('phone').value.trim();
+ const service=document.getElementById('service').value;
+ const message=document.getElementById('message').value.trim();
+
+ const text=[
+  'Hello overheadtankMP!',
+  '',
+  'I want a project consultation.',
+  'Name: '+name,
+  'Mobile: '+phone,
+  'Service: '+service,
+  'Project Details: '+message
+ ].join('\n');
+
+ const whatsappURL='https://wa.me/916202414446?text='+encodeURIComponent(text);
+
+ window.open(whatsappURL,'_blank','noopener');
+});
+</script>
+
+</body>
+</html>
